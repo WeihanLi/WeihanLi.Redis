@@ -51,7 +51,7 @@ StackExchange.Redis 扩展，更简单的泛型操作，并提供一些的适用
 
 ### Installation 安装
 
-Install from [Nuget](https://www.nuget.org/packages/WeihanLi.Redis/)
+Install from [NuGet](https://www.nuget.org/packages/WeihanLi.Redis/)
 
 通过 Nuget 安装 `WeihanLi.Redis`
 
